@@ -1,0 +1,9 @@
+{
+  "name": "demo/clean",
+  "require": {
+    "php": ">=8.0"
+  },
+  "require-dev": {
+    "spatie/laravel-ray": "^1.0"
+  }
+}

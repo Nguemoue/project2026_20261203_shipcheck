@@ -1,0 +1,13 @@
+{
+  "name": "nguemoue/shipcheck",
+  "description": "Fail the build on debug leftovers, leaked secrets, and debug packages before production.",
+  "type": "project",
+  "license": "MIT",
+  "bin": ["shipcheck.php"],
+  "require": {
+    "php": ">=8.0"
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  }
+}
